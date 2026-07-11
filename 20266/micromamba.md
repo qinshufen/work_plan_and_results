@@ -4,3 +4,4 @@ micromamba activate omicverse
 micromamba install ipykernel omicverse -y
 python -m ipykernel install --user --name omicverse --display-name "Python (omicverse)"
 micromamba install mofax -y
+micromamba install conda-forge::decoupler-py=2.1.6
