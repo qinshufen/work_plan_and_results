@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "4c510c332e2efffe",
+        "id": "520d951934dd5621",
         "type": "tabs",
         "children": [
           {
-            "id": "1f20303d51629bf3",
+            "id": "dc9af33ff42c7b71",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "20267/20260714.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "20260714"
+              "title": "新标签页"
             }
           }
         ]
@@ -94,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "20267/20260714.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "20260714 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -184,8 +179,10 @@
       "workspaces:管理工作区布局": false
     }
   },
-  "active": "1f20303d51629bf3",
+  "active": "dc9af33ff42c7b71",
   "lastOpenFiles": [
+    "未命名.base",
+    "20267/20260714.md",
     "spinalsecond/newspinal10000.ipynb",
     "spinalsecond/newspinal9000.ipynb",
     "spinalsecond/newspinal8000.ipynb",
@@ -196,9 +193,7 @@
     "spinalfirst/spinal15000.ipynb",
     "spinalfirst/spinal10000.ipynb",
     "spinalfirst/spinal8000.ipynb",
-    "spinalfirst/spinal7000.ipynb",
     "20267/20260707.md",
-    "20267/20260714.md",
     "未命名.md",
     "6af16dc82305cc7287821f9572675b70.png",
     "20267/988680af4b126c43a89561bb7af23817.png",

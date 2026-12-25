@@ -1,0 +1,16 @@
+# Obsidian machine-local state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+__pycache__/
+*.pyc
+
+# Zotero source snapshots and regenerable evidence exports
+Literature/00-Inbox/Zotero-Notes/
+Literature/90-System/Zotero-Exports/library.json
+Literature/90-System/Zotero-Exports/*.sqlite*
+Literature/90-System/Logs/*.json
+Literature/90-System/Logs/*.log
+
+# Large source attachments stay managed by Zotero
+Literature/**/*.pdf
